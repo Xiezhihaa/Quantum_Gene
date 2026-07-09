@@ -1,0 +1,15 @@
+seed: 42
+epochs: 1087
+
+optimizer:
+  lr: 0.05
+  cls: Adam
+
+scheduler:
+  step_size: 100
+  gamma: 1.0
+
+method: kl-divergence
+train_encoder: false
+loss_threshold: 1e-6
+time_out: 7200

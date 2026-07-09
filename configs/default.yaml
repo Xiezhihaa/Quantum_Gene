@@ -1,0 +1,25 @@
+project:
+  name: quantum_gene
+exp_tag: default-${now:%Y-%m-%d-%H-%M-%S}
+output: outputs/${project.name}/${exp_tag}
+
+hydra:
+  run:
+    dir: ${output}
+  output_subdir: hydra
+  job:
+    chdir: false
+
+defaults:
+  - model: model
+  - data: qgrn
+  - trainer: default
+  - _self_
+
+device: "cpu"
+
+plot:
+  enabled: true
+  hist_limit: 0.01
+  hist_ymax: 0.10
+  grn_threshold: 1

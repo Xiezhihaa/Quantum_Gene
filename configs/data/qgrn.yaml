@@ -1,0 +1,16 @@
+name: qgrn
+mode: cached_csv
+cached_csv_path: Data/QGRN/expr_matrix_pearsonresidual_7.txt
+raw_folder: Data/QGRN
+index_column: genes
+sep: "\t"
+transpose: true
+threshold: 0
+drop_zero: true
+cell_genes:
+  - AICDA
+  - IRF4
+  - PAX5
+  - PRDM1
+  - REL
+  - RELA

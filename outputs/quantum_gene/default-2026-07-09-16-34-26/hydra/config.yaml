@@ -1,0 +1,45 @@
+model:
+  _target_: quantum_gene.circuit
+  symmetry: true
+  drop_zero: true
+  backend: lightning.qubit
+data:
+  name: qgrn
+  mode: cached_csv
+  cached_csv_path: Data/QGRN/expr_matrix_pearsonresidual_7.txt
+  raw_folder: Data/QGRN
+  index_column: genes
+  sep: "\t"
+  transpose: true
+  threshold: 0
+  drop_zero: true
+  cell_genes:
+  - AICDA
+  - IRF4
+  - PAX5
+  - PRDM1
+  - REL
+  - RELA
+trainer:
+  seed: 42
+  epochs: 1087
+  optimizer:
+    lr: 0.05
+    cls: Adam
+  scheduler:
+    step_size: 100
+    gamma: 1.0
+  method: kl-divergence
+  train_encoder: false
+  loss_threshold: 1.0e-06
+  time_out: 7200
+project:
+  name: quantum_gene
+exp_tag: default-${now:%Y-%m-%d-%H-%M-%S}
+output: outputs/${project.name}/${exp_tag}
+device: cpu
+plot:
+  enabled: true
+  hist_limit: 0.01
+  hist_ymax: 0.1
+  grn_threshold: 1

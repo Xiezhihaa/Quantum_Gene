@@ -1,0 +1,4 @@
+_target_: quantum_gene.circuit
+symmetry: false
+drop_zero: true
+backend: lightning.qubit

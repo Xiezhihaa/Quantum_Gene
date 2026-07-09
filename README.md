@@ -70,3 +70,5 @@ The following two pictures are example of the circuit by using QuantumGRN and Al
 After training, the result include training trajectory and parameters of the model are stored in the `outputs/${project.name}/${exp_tag}`, and you can plot gene regulatory network via `plot.py`. The detailed instruction are listed in `tutorial.ipynb`
 
 <h2 id="authors">🖌️ Authors</h2>
+
+[Yu-Cheng Lin](https://github.com/Xiezhihaa)
